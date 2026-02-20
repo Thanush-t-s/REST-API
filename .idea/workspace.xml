@@ -1,0 +1,227 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="44a88b17-8b08-4dee-beca-36cf025277a5" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.idea/PythonProject2.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/Project_Default.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/a.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/data_small/TG_STAID000001.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/data_small/TG_STAID000002.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/data_small/TG_STAID000003.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/data_small/TG_STAID000004.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/data_small/TG_STAID000005.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/data_small/TG_STAID000006.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/data_small/TG_STAID000007.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/data_small/TG_STAID000008.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/data_small/TG_STAID000009.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/data_small/TG_STAID000010.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/data_small/TG_STAID000011.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/data_small/TG_STAID000012.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/data_small/TG_STAID000013.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/data_small/TG_STAID000014.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/data_small/TG_STAID000015.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/data_small/TG_STAID000016.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/data_small/TG_STAID000021.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/data_small/TG_STAID000022.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/data_small/TG_STAID000023.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/data_small/TG_STAID000024.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/data_small/TG_STAID000025.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/data_small/TG_STAID000026.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/data_small/TG_STAID000027.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/data_small/TG_STAID000028.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/data_small/TG_STAID000029.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/data_small/TG_STAID000030.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/data_small/TG_STAID000031.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/data_small/TG_STAID000032.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/data_small/TG_STAID000033.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/data_small/TG_STAID000034.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/data_small/TG_STAID000036.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/data_small/TG_STAID000037.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/data_small/TG_STAID000039.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/data_small/TG_STAID000040.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/data_small/TG_STAID000041.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/data_small/TG_STAID000042.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/data_small/TG_STAID000043.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/data_small/TG_STAID000044.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/data_small/TG_STAID000045.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/data_small/TG_STAID000046.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/data_small/TG_STAID000047.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/data_small/TG_STAID000048.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/data_small/TG_STAID000049.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/data_small/TG_STAID000050.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/data_small/TG_STAID000051.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/data_small/TG_STAID000052.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/data_small/TG_STAID000053.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/data_small/TG_STAID000054.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/data_small/TG_STAID000055.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/data_small/TG_STAID000058.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/data_small/TG_STAID000059.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/data_small/TG_STAID000060.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/data_small/TG_STAID000061.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/data_small/TG_STAID000062.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/data_small/TG_STAID000063.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/data_small/TG_STAID000064.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/data_small/TG_STAID000065.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/data_small/TG_STAID000066.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/data_small/TG_STAID000067.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/data_small/TG_STAID000068.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/data_small/TG_STAID000069.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/data_small/TG_STAID000070.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/data_small/TG_STAID000071.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/data_small/TG_STAID000072.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/data_small/TG_STAID000073.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/data_small/TG_STAID000074.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/data_small/TG_STAID000075.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/data_small/TG_STAID000076.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/data_small/TG_STAID000077.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/data_small/TG_STAID000078.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/data_small/TG_STAID000079.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/data_small/TG_STAID000080.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/data_small/TG_STAID000081.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/data_small/TG_STAID000082.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/data_small/TG_STAID000083.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/data_small/TG_STAID000084.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/data_small/TG_STAID000085.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/data_small/TG_STAID000086.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/data_small/TG_STAID000087.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/data_small/TG_STAID000088.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/data_small/TG_STAID000089.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/data_small/TG_STAID000090.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/data_small/TG_STAID000091.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/data_small/TG_STAID000092.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/data_small/TG_STAID000093.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/data_small/TG_STAID000094.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/data_small/TG_STAID000095.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/data_small/TG_STAID000096.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/data_small/TG_STAID000097.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/data_small/TG_STAID000098.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/data_small/TG_STAID000099.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/data_small/TG_STAID000100.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/data_small/stations.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/main.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/templates/home.html" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="HTML File" />
+        <option value="Python Script" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 1
+}</component>
+  <component name="ProjectId" id="39o0JzD6OnPeybyxaIP4Y7pGCOX" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;DefaultHtmlFileTemplate&quot;: &quot;HTML File&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;Python.main.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;ai.playground.ignore.import.keys.banner.in.settings&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/tstha/PycharmProjects/PythonProject2/data&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  }
+}</component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\tstha\PycharmProjects\PythonProject2\data" />
+      <recent name="C:\Users\tstha\PycharmProjects\PythonProject2" />
+    </key>
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\tstha\PycharmProjects\PythonProject2\static" />
+      <recent name="C:\Users\tstha\PycharmProjects\PythonProject2\templates" />
+    </key>
+  </component>
+  <component name="RunManager">
+    <configuration name="main" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="PythonProject2" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="RUN_TOOL" value="" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/main.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Python.main" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-js-predefined-d6986cc7102b-9b0f141eb926-JavaScript-PY-253.30387.173" />
+        <option value="bundled-python-sdk-4762d8aabb82-6d6dccd035ac-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-253.30387.173" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="44a88b17-8b08-4dee-beca-36cf025277a5" name="Changes" comment="" />
+      <created>1771347051231</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1771347051231</updated>
+      <workItem from="1771347052423" duration="9535000" />
+      <workItem from="1771401927783" duration="10000" />
+      <workItem from="1771402327185" duration="34000" />
+      <workItem from="1771403070710" duration="25000" />
+      <workItem from="1771403465573" duration="36000" />
+      <workItem from="1771557907385" duration="137000" />
+      <workItem from="1771558074811" duration="2389000" />
+      <workItem from="1771604935189" duration="551000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="com.intellij.coverage.CoverageDataManagerImpl">
+    <SUITE FILE_PATH="coverage/PythonProject2$main.coverage" NAME="main Coverage Results" MODIFIED="1771399791326" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+  </component>
+</project>
