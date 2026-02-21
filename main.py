@@ -16,5 +16,20 @@ def about(station, date):
 
     return {'station':station, "date":date, "temperature":temp}
 
+@app.route("/api/v1/<station>")
+def all_data(station):
+    filename = filename = "data/data_small/TG_STAID"+ str(station).zfill(6) + ".txt"
+    df = pd.read_csv(filename, skiprows=20, parse_dates=["    DATE"])
+    result = df.to_dict(orient = "records")
+    return {"date":result}
+
+@app.route("/api/v1/yearly/<station>/<year>")
+def year(station,year):
+    filename = "data/data_small/TG_STAID" + str(station).zfill(6) + ".txt"
+    df = pd.read_csv(filename, skiprows=20)
+    df["    DATE"] = df["    DATE"].astype(str)
+    result = df[df["    DATE"].str.startswith(str(year))].to_dict(orient="records")
+    return result
+
 if __name__=="__main__":
       app.run(debug=True)
